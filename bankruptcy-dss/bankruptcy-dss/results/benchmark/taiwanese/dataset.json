@@ -1,0 +1,23 @@
+{
+  "file": "taiwanese_bankruptcy.csv",
+  "sha256": "67bf2e7c75490f7ad3f76bbce57d49cdc25967cdab607527b94f944863fa14d8",
+  "raw_rows": 6819,
+  "duplicates_removed": 0,
+  "missing_cells": 0,
+  "features": 95,
+  "seed": 42,
+  "splits": {
+    "train": {
+      "n": 4091,
+      "positives": 132
+    },
+    "validation": {
+      "n": 1364,
+      "positives": 44
+    },
+    "test": {
+      "n": 1364,
+      "positives": 44
+    }
+  }
+}

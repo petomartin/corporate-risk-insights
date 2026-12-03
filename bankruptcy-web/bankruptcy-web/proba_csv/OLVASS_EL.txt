@@ -1,0 +1,45 @@
+V3 – CÉLZOTT PRÓBAFÁJLOK
+
+1) Csődkockázat / valamelyik LENGYEL modell:
+01_lengyel_20_rekord.csv: 20 benchmark-tesztrekord. Ellenőrzés után becsüld meg,
+hasonlítsd össze a modelleket, majd mentsd el az elemzést.
+A minta 10 csődös és 10 nem csődös megfigyelést tartalmaz; bemutatóminta,
+nem a vállalati sokaság reprezentatív mintája. Forrás azonosító a company_id végén.
+
+2) Oszlop-hozzárendelés:
+02_oszlop_hozzarendeles.csv: az első ellenőrzés jogosan hibát jelez.
+Nyisd le az Oszlopok hozzárendelése részt:
+- netto_eredmeny_eszkozaranyosan -> Attr1
+- megjegyzes -> Oszlop kihagyása
+Ellenőrizd újra. Az 01 fájllal egyező pontszámoknak kell kijönniük ugyanazon modellel.
+
+3) Hibajelzés:
+03_HIBA_tobb_adathiba.csv: hibás szöveg az 1. adatsor Attr1 mezőjében,
+inf a 2. sor Attr2 mezőjében, hiányzó 3. sor Attr3, üres 4. sor company_id.
+Az elemzés maradjon letiltva. Az üres pénzügyi mutató önmagában figyelmeztetés,
+a szöveg, végtelen érték és üres vállalati azonosító viszont hiba.
+
+4) Vállalati előzmény:
+04_szemlelteto_elozmeny_1.csv és 05_szemlelteto_elozmeny_2.csv.
+Ugyanazt a három benchmarkrekordot tartalmazzák KITALÁLT dátumokkal és azonosítókkal.
+NEM valódi vállalati idősort jelentenek; a felületi összekapcsolás bemutatására szolgálnak.
+Mindkettőt becsüld meg és mentsd el. Az Elemzések és vállalatok oldalon keress DEMO-A-ra:
+két külön dátumú megfigyelésnek kell látszania. Változatlan modellnél pontszámuk azonos.
+
+5) Csődmodell visszamérés:
+A 06_tenyadat_az_01_es_02_fajlhoz.csv kizárólag az 01 vagy a helyesen hozzárendelt 02
+fájlból mentett, 20 soros elemzéshez tartozik. Az eredeti adathalmaz tényleges címkéit
+használja. Az elemzés megnyitása után a Tényadatok feltöltése mezőbe töltsd fel.
+Ne az új becslés CSV-mezőjébe! 20/20 visszamért rekordot kell mutatnia.
+A row az 01/02 feltöltés adatrekordsorszáma, nem a company_id végén lévő forrássor.
+
+6) Költségbecslés és visszamérés:
+07_koltseg_5_ceg.csv: öt KITALÁLT vállalat két-két éve. Költségarány / Ridge nézetben
+ellenőrizd, becsüld meg, mentsd el. Öt eredményrekord készül, 2026-os célévvel.
+08_szimulalt_koltseg_tenyadat.csv: ehhez az öt eredményhez kitalált 2026-os tényarányok.
+A mentett elemzés Tényadatok mezőjébe töltsd fel. Ezekből számolt metrikák csak
+funkcionális próbák, nem a modell tudományos teljesítményeredményei.
+
+Az adatminőségi figyelmeztetések és pontszámok a mentett modellváltozattól függhetnek.
+A 01/02/06 alapját az UCI Polish Companies Bankruptcy 5year.arff részhalmaza adja.
+Forrás és licenc: a projekt FORRASOK.md fájljában.

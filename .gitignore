@@ -1,0 +1,30 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Frontend
+node_modules/
+dist/
+coverage/
+
+# IDE
+.idea/
+.vscode/
+
+# Helyi konfiguráció és titkos adatok
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Naplók
+*.log
+
+# Operációs rendszer
+.DS_Store
+Thumbs.db

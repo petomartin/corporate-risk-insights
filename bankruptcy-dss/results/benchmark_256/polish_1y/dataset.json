@@ -1,0 +1,35 @@
+{
+  "file": "5year.arff",
+  "sha256": "cb3f6f250ac46bd8d18e9a222f489fe8ee3e396fcec18959f5a0ef8e8169b2fc",
+  "raw_rows": 5910,
+  "duplicates_removed": 60,
+  "missing_cells": 4634,
+  "features": 64,
+  "seed": 42,
+  "splits": {
+    "train": {
+      "n": 256,
+      "positives": 18
+    },
+    "validation": {
+      "n": 256,
+      "positives": 18
+    },
+    "test": {
+      "n": 256,
+      "positives": 18
+    },
+    "unused_train": {
+      "n": 3254,
+      "positives": 227
+    },
+    "unused_validation": {
+      "n": 914,
+      "positives": 63
+    },
+    "unused_test": {
+      "n": 914,
+      "positives": 64
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "started_at_utc": "2026-11-17T19:00:23.379596+00:00",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.6.0"
+  },
+  "tests_run": 30,
+  "passed": 30,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "successful": true,
+  "duration_seconds": 1.182,
+  "cases": [
+    {
+      "test": "test_application.ApiTests.test_25_model_catalog",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.ApiTests.test_26_validation_and_prediction",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.ApiTests.test_27_invalid_input_cannot_bypass_validation",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.ApiTests.test_28_stale_fingerprint",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.ApiTests.test_29_save_reopen_and_outcomes",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.ApiTests.test_30_unknown_route_and_model",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.CostTests.test_15_year_pair_features",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.CostTests.test_16_missing_previous_year",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.CostTests.test_17_zero_sales_and_duplicate_year",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.CostTests.test_18_training_cutoff_and_date_order",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.CsvValidationTests.test_01_valid_csv",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.CsvValidationTests.test_02_semicolon_decimal_comma_and_bom",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.CsvValidationTests.test_03_missing_required_column",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.CsvValidationTests.test_04_invalid_and_infinite_numbers",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.CsvValidationTests.test_05_partial_missing_is_warning",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.CsvValidationTests.test_06_all_missing_is_error",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.CsvValidationTests.test_07_mapping_and_ignored_column",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.CsvValidationTests.test_08_invalid_csv_structure",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.CsvValidationTests.test_09_upload_limits",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.CsvValidationTests.test_10_date_and_company_errors",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.PredictionTests.test_19_repeatable_prediction_without_refit",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.PredictionTests.test_20_model_save_reload",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.StatementTests.test_11_known_ratios_and_missing_values",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.StatementTests.test_12_zero_denominator",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.StatementTests.test_13_negative_profit_and_decimal_comma",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.StatementTests.test_14_reject_invalid_statement_values",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.StorageTests.test_21_save_read_and_history",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.StorageTests.test_22_cost_evaluation_percentage_points",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.StorageTests.test_23_invalid_outcomes_leave_record_unchanged",
+      "status": "passed"
+    },
+    {
+      "test": "test_application.StorageTests.test_24_invalid_analysis_identifier",
+      "status": "passed"
+    }
+  ],
+  "source_sha256": {
+    "src\\analysis_store.py": "df22a55e10aa898c3d3e26fa9f1b740c862f08270b4bdc4f89a196d4fb9484ec",
+    "src\\evaluate.py": "d4661c82878702d59b42aab27cd611a74325383653b8b79e1f68fbaf09231639",
+    "src\\indicator_dictionary.py": "938559752fede8e37842f9f346450cd82eb0d01240e6a38aad97fb9a0b92153b",
+    "src\\input_validation.py": "a4574b5301b8e948056ad30d1f6c787672d96cd8f690e62b4fd9166d81c92905",
+    "src\\preprocessing.py": "12603181237cb4256acbd89f8b453db87704bb53e1fea043ea2f749ede33b1eb",
+    "src\\statement_ratios.py": "92b087e8cde26917d6e1587847675fadeeab9a6e98c9de3cce45f04487858213",
+    "src\\train_models.py": "a8a38f086ae95fe6f3e09d10cf7c4fb214213988c311973554e63e733ff01098",
+    "src\\web_service.py": "55de40b3c1a046afc0eec5460e92a883b87de5b2173078e2a35b032c93367fdf",
+    "scripts\\14_web_api.py": "98e139b6a7d1c21a8e812d655d59e87a720d7b25f431538fabd7a699be9a3010",
+    "scripts\\15_run_tests.py": "9a9cfe339742cf4055cd7a86ce46903296b22e9f88c820258fe11a4d503a5a7e",
+    "tests\\test_application.py": "509a879a1983ade9c1bb8d78acb2ed329693a5b58bbcf78208426121768e1ae2"
+  },
+  "scope": "Synthetic-fixture Python module and real HTTP tests; no browser or production-model coverage."
+}

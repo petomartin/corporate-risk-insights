@@ -1,0 +1,44 @@
+test_25_model_catalog (test_application.ApiTests.test_25_model_catalog) ... ok
+test_26_validation_and_prediction (test_application.ApiTests.test_26_validation_and_prediction) ... ok
+test_27_invalid_input_cannot_bypass_validation (test_application.ApiTests.test_27_invalid_input_cannot_bypass_validation) ... ok
+test_28_stale_fingerprint (test_application.ApiTests.test_28_stale_fingerprint) ... ok
+test_29_save_reopen_and_outcomes (test_application.ApiTests.test_29_save_reopen_and_outcomes) ... ok
+test_30_unknown_route_and_model (test_application.ApiTests.test_30_unknown_route_and_model) ... ok
+test_15_year_pair_features (test_application.CostTests.test_15_year_pair_features) ... ok
+test_16_missing_previous_year (test_application.CostTests.test_16_missing_previous_year) ... ok
+test_17_zero_sales_and_duplicate_year (test_application.CostTests.test_17_zero_sales_and_duplicate_year) ... ok
+test_18_training_cutoff_and_date_order (test_application.CostTests.test_18_training_cutoff_and_date_order) ... ok
+test_01_valid_csv (test_application.CsvValidationTests.test_01_valid_csv) ... ok
+test_02_semicolon_decimal_comma_and_bom (test_application.CsvValidationTests.test_02_semicolon_decimal_comma_and_bom) ... ok
+test_03_missing_required_column (test_application.CsvValidationTests.test_03_missing_required_column) ... ok
+test_04_invalid_and_infinite_numbers (test_application.CsvValidationTests.test_04_invalid_and_infinite_numbers) ... ok
+test_05_partial_missing_is_warning (test_application.CsvValidationTests.test_05_partial_missing_is_warning) ... ok
+test_06_all_missing_is_error (test_application.CsvValidationTests.test_06_all_missing_is_error) ... ok
+test_07_mapping_and_ignored_column (test_application.CsvValidationTests.test_07_mapping_and_ignored_column) ... ok
+test_08_invalid_csv_structure (test_application.CsvValidationTests.test_08_invalid_csv_structure) ... ok
+test_09_upload_limits (test_application.CsvValidationTests.test_09_upload_limits) ... ok
+test_10_date_and_company_errors (test_application.CsvValidationTests.test_10_date_and_company_errors) ... ok
+test_19_repeatable_prediction_without_refit (test_application.PredictionTests.test_19_repeatable_prediction_without_refit) ... ok
+test_20_model_save_reload (test_application.PredictionTests.test_20_model_save_reload) ... ok
+test_11_known_ratios_and_missing_values (test_application.StatementTests.test_11_known_ratios_and_missing_values) ... ok
+test_12_zero_denominator (test_application.StatementTests.test_12_zero_denominator) ... ok
+test_13_negative_profit_and_decimal_comma (test_application.StatementTests.test_13_negative_profit_and_decimal_comma) ... ok
+test_14_reject_invalid_statement_values (test_application.StatementTests.test_14_reject_invalid_statement_values) ... ok
+test_21_save_read_and_history (test_application.StorageTests.test_21_save_read_and_history) ... ok
+test_22_cost_evaluation_percentage_points (test_application.StorageTests.test_22_cost_evaluation_percentage_points) ... ERROR
+test_23_invalid_outcomes_leave_record_unchanged (test_application.StorageTests.test_23_invalid_outcomes_leave_record_unchanged) ... ok
+test_24_invalid_analysis_identifier (test_application.StorageTests.test_24_invalid_analysis_identifier) ... ok
+
+======================================================================
+ERROR: test_22_cost_evaluation_percentage_points (test_application.StorageTests.test_22_cost_evaluation_percentage_points)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\PetoM\Desktop\uni\diplomamunka_benchmark_projekt\bankruptcy-dss\tests\test_application.py", line 238, in test_22_cost_evaluation_percentage_points
+    self.assertAlmostEqual(store.company_history("TEST-A")["rows"][0]["actual_ratio"], .61)
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+KeyError: 'actual_ratio'
+
+----------------------------------------------------------------------
+Ran 30 tests in 3.280s
+
+FAILED (errors=1)
